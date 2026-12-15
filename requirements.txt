@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+torch
+transformers
+sentencepiece
+protobuf
+tqdm
+openpyxl
+pyarrow
+requests
+matplotlib
+seaborn
+ipython
+jupyter

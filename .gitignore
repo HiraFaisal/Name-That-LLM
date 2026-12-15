@@ -1,0 +1,27 @@
+# Local datasets and trained models
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.joblib
+*.safetensors
+*.pt
+*.pth
+/Best models/
+/output/
+/outputs/
+
+# Reports and presentations
+*.pdf
+*.pptx
+
+# Python and local environment files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.partial
